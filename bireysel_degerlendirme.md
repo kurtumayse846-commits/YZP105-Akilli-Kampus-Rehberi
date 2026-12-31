@@ -19,7 +19,7 @@ Güncel harita kullanmak, rotayı BFS gibi bir algoritmayla hesaplamak, her adı
 Yalnızca gerekli veriyi toplamak, açık bilgilendirme yapmak (KVKK), kamera görüntülerinde yüzleri bulanıklaştırmak veya görüntüyü saklamamak, verileri şifrelemek, erişimi sınırlamak ve saklama süresi belirlemek.
 
 **7. Deneylerdeki en önemli hata?**
-[TESTLERDEN SONRA YAZ]
+En önemli hata, basit promptta asistanın önce geçersiz bir rota yazıp sonradan düzeltmesiydi. Kullanıcı ilk rotayı izlerse yanlış yönlenebilirdi.
 
 **8. Ne zaman insan kontrolü gerekir?**
 Güven skoru %80'in altındaysa (Örnek 4 ve 6), kamera ile harita bilgisi çelişiyorsa, hiçbir açık rota yoksa, acil durum veya erişilebilirlik ihtiyacında. Örnek 2 yüksek güvenle de hata olabildiğini gösterdiği için otomatik kabul edilenler de ara ara denetlenmelidir.
